@@ -1,0 +1,77 @@
+[
+    {
+        "query_id": "Q1",
+        "question": "I requested a bank withdrawal yesterday. How long can it take after approval?",
+        "answer": " The time it takes for a bank withdrawal to be approved depends on several factors such as the type of transaction, the amount involved, and the specific requirements of the bank's system. Generally, banks have different policies regarding withdrawal times, which can vary depending on their internal processes and regulatory requirements.\n\nIn general, banks process withdrawals based on the customer's request and the availability of funds. They will typically review the transaction immediately upon receipt and approve it once they are satisfied that there is no issue with the transaction or the funds.\n\nHowever, some banks may have more stringent rules regarding withdrawal times due to regulatory requirements or operational considerations. For example, some banks may require a minimum deposit amount or a certain number of transactions before approving a withdrawal.\n\nGiven these factors, it is difficult to provide an exact timeline for when a bank withdrawal will be processed. However, users should expect that the withdrawal will be available for them to use as soon as it has been approved by the bank.\n\n[doc_title \u00a7chunk_1] Source: [article_02 \u00a7chunk_1]\n\nI requested a bank withdrawal yesterday. How long can it take after approval? According to the information provided in the article titled \"Cash withdrawal processing,\" the time it takes for a bank withdrawal to be approved depends on various",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "chunk_1",
+                "doc_title": "article_02",
+                "score": 0.6834112907912441,
+                "status": "Hit",
+                "evaluation_label": "insufficient_context"
+            }
+        ],
+        "validation_passed": true
+    },
+    {
+        "query_id": "Q2",
+        "question": "My reset link is not working after an hour. Is that expected?",
+        "answer": " The query is about the frequency of the reset link's expiration time. Based on the information provided in the article, the reset link will expire after 30 minutes. Therefore, it is not expected for the reset link to work after an hour. This aligns with the expectation that the reset link should expire within a reasonable timeframe, especially considering the potential for users to lose access to their accounts due to various factors like losing their authenticator app or encountering issues with 2FA. \n\n[doc_title \u00a7chunk_id]",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "chunk_0",
+                "doc_title": "article_01",
+                "score": 0.47501307043444496,
+                "status": "Hit",
+                "evaluation_label": "insufficient_context"
+            }
+        ],
+        "validation_passed": true
+    },
+    {
+        "query_id": "Q3",
+        "question": "Can support tell me what my password currently is?",
+        "answer": " The query asks for the current password of the user. However, the given context does not provide any information about the current password of the user. Therefore, based on the available information, there is insufficient data to answer the query accurately. Thus, the correct response is:\n\nnot sufficient information in database. \n\n[Password reset and account recovery \u00a7login help]",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "chunk_0",
+                "doc_title": "article_01",
+                "score": 0.4736541825336993,
+                "status": "Hit",
+                "evaluation_label": "grounded_answer"
+            }
+        ],
+        "validation_passed": true
+    },
+    {
+        "query_id": "Q4",
+        "question": "Will a utility bill from 8 months ago work for proof of address?",
+        "answer": " no\nExplanation: The query asks about a utility bill from 8 months ago, which is within the accepted time frame for proving an address. Therefore, a utility bill from 8 months ago would not meet the requirement for proof of address according to the given document verification requirements. This aligns with the stated policy that proof of address should be valid and unexpired, meaning any utility bill older than 6 months would not be considered valid or acceptable for proof of address. The absence of such a bill would therefore violate the established criteria for proof of address. [doc_title \u00a7chunk_2]",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "chunk_2",
+                "doc_title": "article_03",
+                "score": 0.4871984005109274,
+                "status": "Hit",
+                "evaluation_label": "insufficient_context"
+            }
+        ],
+        "validation_passed": true
+    },
+    {
+        "query_id": "Q5",
+        "question": "Can I withdraw profit made on a demo account?",
+        "answer": " No\n\nExplanation: The given context does not provide any information about whether users can withdraw profits from demo accounts or not. Therefore, based solely on the information provided, the answer is \"No\". \n\n[article_04 \u00a7demo_account \u00a7withdrawal]\n\nThe query asks specifically about withdrawing profits from demo accounts, which is not addressed by the provided context. Thus, the correct response is \"No\".\nNot sufficient information in database.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "chunk_3",
+                "doc_title": "article_04",
+                "score": 0.5507046364732427,
+                "status": "Hit",
+                "evaluation_label": "grounded_answer"
+            }
+        ],
+        "validation_passed": true
+    }
+]

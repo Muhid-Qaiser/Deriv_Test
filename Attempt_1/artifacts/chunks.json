@@ -1,0 +1,34 @@
+[
+    {
+        "chunk_id": "chunk_0",
+        "doc_title": "Password reset and account recovery",
+        "section": "Login help",
+        "text": "Title: Password reset and account recovery\nSection: Login help\n\nIf a user forgets their password, they can request a reset email from the login page.\nReset links expire after 30 minutes.\nFor security reasons, support agents cannot see or manually reveal user passwords.\nIf two-factor authentication is enabled and the user lost access to their authenticator app, backup codes can be used.\nIf backup codes are unavailable, the user must complete identity verification before 2FA can be reset.",
+        "start_char": 0,
+        "end_char": 491
+    },
+    {
+        "chunk_id": "chunk_1",
+        "doc_title": "Cash withdrawal processing",
+        "section": "Payments",
+        "text": "Title: Cash withdrawal processing\nSection: Payments\n\nWithdrawal requests submitted before 17:00 UTC are usually reviewed on the same business day.\nBank withdrawals may take 1 to 3 business days after approval.\nE-wallet withdrawals are typically processed within 4 hours after approval.\nIf an account is under compliance review, withdrawals remain pending until the review is completed.\nUsers can check the withdrawal status from the cashier history page",
+        "start_char": 0,
+        "end_char": 453
+    },
+    {
+        "chunk_id": "chunk_2",
+        "doc_title": "Document verification requirements",
+        "section": "Verification",
+        "text": "Title: Document verification requirements\nSection: Verification\n\nProof of identity documents must be valid and unexpired.\nProof of address documents must show the user's full name, address, and issue date.\nUtility bills older than 6 months are not accepted.\nBank statements older than 3 months are not accepted.\nImages must be clear, uncropped, and readable.",
+        "start_char": 0,
+        "end_char": 358
+    },
+    {
+        "chunk_id": "chunk_3",
+        "doc_title": "Demo account behaviour",
+        "section": "Trading",
+        "text": "Title: Demo account behaviour\nSection: Trading\n\nDemo accounts use virtual funds and do not reflect real-market execution exactly.\nPrices may be delayed in some environments.\nDemo profit cannot be withdrawn.\nUsers should switch to a real account to trade with real funds.",
+        "start_char": 0,
+        "end_char": 270
+    }
+]
